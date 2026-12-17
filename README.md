@@ -15,6 +15,8 @@ Ward-Beck Systems M405C, 1975|8. Wiki page: [M405C on WBSps.ca](https://wardbeck
 
 **For sale:** [3 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1975 - M405C - P2.jpg](MANUALS/1975%20-%20M405C%20-%20P2.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
